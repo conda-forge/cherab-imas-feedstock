@@ -8,8 +8,6 @@ package:
 source:
   url: https://github.com/cherab/imas/archive/v${{ version }}.tar.gz
   sha256: 69519913c97a73f79df47fb83ef49bf1b992243987651dbf34227d9a9ab9c699
-  patches:
-    - fix_timeout.patch
 
 build:
   skip:
