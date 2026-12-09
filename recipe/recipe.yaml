@@ -1,5 +1,5 @@
 context:
-  version: "0.8.1"
+  version: "0.9.0"
 
 package:
   name: cherab-imas
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/cherab/imas/archive/v${{ version }}.tar.gz
-  sha256: 69519913c97a73f79df47fb83ef49bf1b992243987651dbf34227d9a9ab9c699
+  sha256: a92aab9a032edfcd13ebc6ea23b67daa694f80c41225730f66d4b70245dbec62
 
 build:
   skip:
